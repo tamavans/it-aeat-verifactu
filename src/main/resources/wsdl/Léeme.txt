@@ -1,0 +1,4 @@
+Se reemplaza 'type="dateTime"' por 'type="string"'. Los campos de tipo dateTime deberan tener el formato "yyyy-MM-dd'T'HH:mm:ssXXX".
+
+Añadimos a la etique "xs:schema" del archivo SistemaFacturacion.wsdl la siguiente línea para que cxf-codegen-plugin genere las clases asociadas a EventosSIF:
+<xs:import namespace="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/EventosSIF.xsd" schemaLocation="EventosSIF.xsd"/>
