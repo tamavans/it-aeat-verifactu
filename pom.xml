@@ -33,13 +33,11 @@
 		<xades4j-version>2.4.0</xades4j-version>
 	</properties>
 	<dependencies>
-		<!-- for remove 1.0.0 2025-01-31
 		<dependency>
 			<groupId>org.apache.cxf</groupId>
 			<artifactId>cxf-rt-frontend-jaxws</artifactId>
 			<version>${cxf.version}</version>
 		</dependency>
-		-->
 		<dependency>
 			<groupId>org.apache.cxf</groupId>
 			<artifactId>cxf-rt-transports-http</artifactId>
@@ -125,6 +123,11 @@
 						<groupId>org.apache.maven.plugins</groupId>
 						<artifactId>maven-dependency-plugin</artifactId>
 						<version>${maven-dependency-plugin-version}</version>
+						<configuration>
+							<usedDependencies>
+								<dependency>org.apache.cxf:cxf-rt-frontend-jaxws</dependency> <!-- Requerida: jakarta.xml.ws.WebServiceException: Provider com.sun.xml.ws.spi.ProviderImpl not found -->
+							</usedDependencies>
+						</configuration>
 						<executions>
 							<execution>
 								<id>analyze-dependencies</id>
