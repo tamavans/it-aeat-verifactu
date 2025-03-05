@@ -127,6 +127,7 @@
 							<usedDependencies>
 								<dependency>org.apache.cxf:cxf-rt-frontend-jaxws</dependency> <!-- Requerida: jakarta.xml.ws.WebServiceException: Provider com.sun.xml.ws.spi.ProviderImpl not found -->
 							</usedDependencies>
+							<verbose>true</verbose>
 						</configuration>
 						<executions>
 							<execution>
