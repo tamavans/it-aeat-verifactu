@@ -23,14 +23,11 @@
 		DEPENDENCIAS
 		===========================================================================================
 		-->
-		<cxf.version>4.0.6</cxf.version>
-		<xmlsec-version>4.0.2</xmlsec-version>
+		<cxf.version>4.1.1</cxf.version>
 		<commons-codec-version>1.16.1</commons-codec-version>
 		<jakarta.xml.bind-api-version>4.0.2</jakarta.xml.bind-api-version>
-		<jakarta.xml.ws-api-version>3.0.1</jakarta.xml.ws-api-version>
+		<jakarta.xml.ws-api-version>4.0.2</jakarta.xml.ws-api-version>
 		<jakarta.jws-api-version>3.0.0</jakarta.jws-api-version>
-		<commons-beanutils-version>1.9.4</commons-beanutils-version>
-		<xades4j-version>2.4.0</xades4j-version>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -47,16 +44,6 @@
 			<groupId>org.apache.cxf</groupId>
 			<artifactId>cxf-rt-features-logging</artifactId>
 			<version>${cxf.version}</version>
-		</dependency>
-		<dependency>
-			<groupId>com.googlecode.xades4j</groupId>
-			<artifactId>xades4j</artifactId>
-			<version>${xades4j-version}</version>
-		</dependency>
-		<dependency>
-			<groupId>commons-beanutils</groupId>
-			<artifactId>commons-beanutils</artifactId>
-			<version>${commons-beanutils-version}</version>
 		</dependency>
 		<dependency>
 			<groupId>jakarta.jws</groupId>
@@ -87,11 +74,6 @@
 			<groupId>commons-codec</groupId>
 			<artifactId>commons-codec</artifactId>
 			<version>${commons-codec-version}</version>
-		</dependency>
-		<dependency>
-			<groupId>org.apache.santuario</groupId>
-			<artifactId>xmlsec</artifactId>
-			<version>${xmlsec-version}</version>
 		</dependency>
 	</dependencies>
 	<build>
@@ -164,24 +146,27 @@
 											<extraargs>
 												<!-- Mapeo del namespace principal -->
 												<extraarg>-p</extraarg>
-												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SistemaFacturacion.wsdl=es.aeat.sistemafacturacion</extraarg>
+												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SistemaFacturacion.wsdl=es.gossan.it.aeat.verifactu.sistemafacturacion</extraarg>
 												<!-- Mapeo de los namespaces importados -->
 												<extraarg>-p</extraarg>
-												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroInformacion.xsd=es.aeat.suministroinformacion</extraarg>
+												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroInformacion.xsd=es.gossan.it.aeat.verifactu.suministroinformacion</extraarg>
 												<extraarg>-p</extraarg>
-												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroLR.xsd=es.aeat.suministrolr</extraarg>
+												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroLR.xsd=es.gossan.it.aeat.verifactu.suministrolr</extraarg>
 												<extraarg>-p</extraarg>
-												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaSuministro.xsd=es.aeat.respuestasuministro</extraarg>
+												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaSuministro.xsd=es.gossan.it.aeat.verifactu.respuestasuministro</extraarg>
 												<extraarg>-p</extraarg>
-												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/EventosSIF.xsd=es.aeat.eventossif</extraarg>
+												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/EventosSIF.xsd=es.gossan.it.aeat.verifactu.eventossif</extraarg>
 												<extraarg>-p</extraarg>
 												<extraarg>http://www.w3.org/2000/09/xmldsig#=org.w3.xmldsig</extraarg>
 												<extraarg>-p</extraarg>
-												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/ConsultaLR.xsd=es.aeat.consultalr</extraarg>
+												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/ConsultaLR.xsd=es.gossan.it.aeat.verifactu.consultalr</extraarg>
 												<extraarg>-p</extraarg>
-												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaConsultaLR.xsd=es.aeat.respuestaconsultalr</extraarg>
+												<extraarg>https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaConsultaLR.xsd=es.gossan.it.aeat.verifactu.respuestaconsultalr</extraarg>
 												<extraarg>-verbose</extraarg>
 											</extraargs>
+											<bindingFiles>
+												<bindingFile>${basedir}/src/main/resources/bindings.xml</bindingFile>
+											</bindingFiles>
 										</wsdlOption>
 									</wsdlOptions>
 									<additionalJvmArgs>-Djavax.xml.accessExternalDTD=all</additionalJvmArgs>

@@ -47,7 +47,7 @@
 	</complexType>
 	<complexType name="RegistroRespuestaConsultaRegFacturacionType">
 		<sequence>
-			<element name="IDFactura" type="sf:IDFacturaExpedidaType"/>			
+			<element name="IDFactura" type="sf:IDFacturaExpedidaType"/>
 			<element name="DatosRegistroFacturacion" type="sfLRRC:RespuestaDatosRegistroFacturacionType"/>
 			<element name="DatosPresentacion" type="sf:DatosPresentacion2Type" minOccurs="0"/>
 			<element name="EstadoRegistro" type="sfLRRC:EstadoRegFactuType"/>
@@ -82,7 +82,7 @@
 					<documentation xml:lang="es"> Solo se informa el campo NombreRazonEmisor si se realiza la consulta con valor S en el campo MostrarNombreRazonEmisor </documentation>
 				</annotation>
 			</element>
-			<element name="RefExterna" type="sf:TextMax70Type" minOccurs="0"/>
+			<element name="RefExterna" type="sf:TextMax60Type" minOccurs="0"/>
 			<element name="Subsanacion" type="sf:SubsanacionType" minOccurs="0"/>
 			<element name="RechazoPrevio" type="sf:RechazoPrevioType" minOccurs="0"/>
 			<element name="SinRegistroPrevio" type="sf:SinRegistroPrevioType" minOccurs="0"/>
@@ -152,6 +152,7 @@
 					</choice>
 				</complexType>
 			</element>
+			<element name="SistemaInformatico" type="sf:SistemaInformaticoType" minOccurs="0"/>
 			<element name="FechaHoraHusoGenRegistro" type="string" minOccurs="0"/>
 			<element name="NumRegistroAcuerdoFacturacion" type="sf:TextMax15Type" minOccurs="0"/>
 			<element name="IdAcuerdoSistemaInformatico" type="sf:TextMax16Type" minOccurs="0"/>

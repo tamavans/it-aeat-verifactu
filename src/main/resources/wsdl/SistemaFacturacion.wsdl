@@ -10,7 +10,7 @@
 			<xs:import namespace="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaSuministro.xsd" schemaLocation="RespuestaSuministro.xsd"/>
 			<xs:import namespace="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/EventosSIF.xsd" schemaLocation="EventosSIF.xsd"/>
 		</xs:schema>
-	</wsdl:types> 
+	</wsdl:types>
 	<wsdl:message name="EntradaRegFactuSistemaFacturacion">
 		<wsdl:part name="RegFactuSistemaFacturacion" element="sfLR:RegFactuSistemaFacturacion"/>
 	</wsdl:message>
@@ -75,11 +75,11 @@
 	<wsdl:service name="sfVerifactu">
 		<!--  Sistemas que emiten facturas verificables. Entorno de PRODUCCION -->
 		<wsdl:port name="SistemaVerifactu" binding="sfWdsl:sfVerifactu">
-			<soap:address location="xxxxxxxxxx"/>
+			<soap:address location="https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP"/>
 		</wsdl:port>
 		<!--  Sistemas que emiten facturas verificables. Entorno de PRODUCCION para acceso con certificado de sello -->
 		<wsdl:port name="SistemaVerifactuSello" binding="sfWdsl:sfVerifactu">
-			<soap:address location="xxxxxxxxxx"/>
+			<soap:address location="https:///www10.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP"/>
 		</wsdl:port>
 		<!--  Sistemas que emiten facturas verificables. Entorno de PRUEBAS -->
 		<wsdl:port name="SistemaVerifactuPruebas" binding="sfWdsl:sfVerifactu">
@@ -93,11 +93,11 @@
 	<wsdl:service name="sfRequerimiento">
 		<!-- Sistemas que emiten facturas NO verificables. (Remision bajo requerimiento). Entorno de PRODUCCION -->
 		<wsdl:port name="SistemaRequerimiento" binding="sfWdsl:sfRequerimiento">
-			<soap:address location="xxxxxxxxxx"/>
+			<soap:address location="https:///www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/RequerimientoSOAP"/>
 		</wsdl:port>
 		<!-- Sistemas que emiten facturas NO verificables. (Remision bajo requerimiento). Entorno de PRODUCCION para acceso con certificado de sello -->
 		<wsdl:port name="SistemaRequerimientoSello" binding="sfWdsl:sfRequerimiento">
-			<soap:address location="xxxxxxxxxx"/>
+			<soap:address location="https:///www10.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/RequerimientoSOAP"/>
 		</wsdl:port>
 		<!-- Sistemas que emiten facturas NO verificables. (Remision bajo requerimiento). Entorno de PRUEBAS -->
 		<wsdl:port name="SistemaRequerimientoPruebas" binding="sfWdsl:sfRequerimiento">
