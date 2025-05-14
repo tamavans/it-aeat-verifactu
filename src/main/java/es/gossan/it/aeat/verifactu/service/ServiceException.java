@@ -2,7 +2,7 @@ package es.gossan.it.aeat.verifactu.service;
 
 import org.apache.cxf.ext.logging.event.LogEvent;
 
-public class ServiceException extends RuntimeException {
+public class ServiceException extends Exception {
 
     private static final long serialVersionUID = -2179902807068206321L;
 

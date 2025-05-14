@@ -67,7 +67,7 @@ public class ServiceVerifactu {
      *            Objeto con los datos de la solicitud.
      * @return ServiceResponseDTO con los datos de la respuesta del sistema Verifactu.
      */
-    public ServiceResponseDTO remision(ServiceResquestDTO serviceResquestDTO) {
+    public ServiceResponseDTO remision(ServiceResquestDTO serviceResquestDTO) throws ServiceException {
 
         LogEventSenderService logOutSender = new LogEventSenderService();
         LogEventSenderService logInSender = new LogEventSenderService();
@@ -126,7 +126,7 @@ public class ServiceVerifactu {
      *            Objeto con los datos de la solicitud.
      * @return ServiceResponseDTO con los datos de la respuesta del sistema de requerimientos.
      */
-    public ServiceResponseDTO requerimiento(ServiceResquestDTO serviceResquestDTO) {
+    public ServiceResponseDTO requerimiento(ServiceResquestDTO serviceResquestDTO) throws ServiceException {
 
         LogEventSenderService logOutSender = new LogEventSenderService();
         LogEventSenderService logInSender = new LogEventSenderService();
