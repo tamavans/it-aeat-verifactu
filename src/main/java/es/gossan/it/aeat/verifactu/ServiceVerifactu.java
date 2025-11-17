@@ -79,6 +79,8 @@ public class ServiceVerifactu {
             loggingFeature.setPrettyLogging(true);
             loggingFeature.setVerbose(true);
             loggingFeature.setLogMultipart(true);
+            loggingFeature.setLimit(-1); // sin truncamiento
+            loggingFeature.setInMemThreshold(-1L); // mantener en memoria (por defecto ya es -1)
             loggingFeature.setOutSender(logOutSender);
             loggingFeature.setInSender(logInSender);
 
@@ -138,6 +140,8 @@ public class ServiceVerifactu {
             loggingFeature.setPrettyLogging(true);
             loggingFeature.setVerbose(true);
             loggingFeature.setLogMultipart(true);
+            loggingFeature.setLimit(-1); // sin truncamiento
+            loggingFeature.setInMemThreshold(-1L); // mantener en memoria (por defecto ya es -1)
             loggingFeature.setOutSender(logOutSender);
             loggingFeature.setInSender(logInSender);
 
